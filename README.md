@@ -1,5 +1,6 @@
 # 💫 About Me:
 I'm a final-year Computer Science student and a developer who enjoys building practical, hands-on projects. I work mainly with modern web technologies — especially React on the frontend — and I’m always exploring new tools that help me build clean, scalable applications.<br><br>I’m currently learning and working in the field of data mining, focusing on extracting insights, working with datasets, and understanding real-world applications of data-driven decision making. This area has become a key part of my growth as a developer, and I'm continuously expanding my skills in it.<br><br>I enjoy collaborating on projects, turning ideas into fully functional applications, and writing code that’s readable, maintainable, and aligned with good engineering practices.
+"What a one programmer can do in a month, two programmers can do it in two months."
 
 
 ## 🌐 Socials:
